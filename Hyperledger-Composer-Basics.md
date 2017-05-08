@@ -6,7 +6,8 @@ Business Network must contain
 * 1. 		Assets ( tangible or non tangible)
 * 1. 		Registry (Ledger)
 * 1. 		Transactions (logic)
-		
+	
+Link Referred: https://hyperledger.github.io/composer/unstable/business-network/businessnetworkdefinition.html	
 ### Technical way
 Business Network Definitions contains
 * Model files(Relationship between assets, participants, and transactions)
