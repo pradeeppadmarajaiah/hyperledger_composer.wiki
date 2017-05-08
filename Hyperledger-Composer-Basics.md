@@ -3,7 +3,7 @@ Link Referred : https://hyperledger.github.io/composer/unstable/business-network
 ### Functional way
 Business Network must contain 
 * 1. 		Participants (members in the network)
-* 1. 		Assets ( tangible or non tangible)
+* 1. 		Assets (tangible or non tangible)
 * 1. 		Registry (Ledger)
 * 1. 		Transactions (logic)
 	
