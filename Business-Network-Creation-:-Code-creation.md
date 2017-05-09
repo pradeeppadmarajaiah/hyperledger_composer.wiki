@@ -1,6 +1,6 @@
 Business Network Creation is modelled technically as follows
 
-* **asset** : the First asset is created. Can be tangible or non-tangible.
+* **asset** : As the First step, asset is created. Can be tangible or non-tangible.
 
 **Syntax for creating asset**
 
@@ -22,6 +22,12 @@ Here the asset is the product which has the unique id. It contains
 * Name of the product (productName)
 * Status of the product(Yes for Available or No for not available)
 
+Raw Syntax of asset creation will look like 
 
+`asset <asset name> identified by <asset id> {`
 
+  `o <variable definition>`
 
+  `--> <reference definition>`
+
+`}`
